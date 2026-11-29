@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-11-30",
+ "generated_jst": "2026-11-30 07:52",
+ "pairs": {
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "トレンドは上向きだが、植田総裁が12月利上げの可能性を残しており講演次第で円高に振れる恐れ。データも金曜のまま"
+  },
+  "EURUSD": {
+   "direction": "SHORT",
+   "reason": "トレンドは下向きでドル指数・米金利ともに上昇。ただし夜のラガルド講演前後は避ける"
+  },
+  "GBPUSD": {
+   "direction": "SHORT",
+   "reason": "トレンドは下向き、ドル高・米金利上昇と一致。大きな英指標なし"
+  },
+  "AUDUSD": {
+   "direction": "WAIT",
+   "reason": "方向が弱く、前日は外れ。見送る理由の方が多い"
+  },
+  "EURJPY": {
+   "direction": "WAIT",
+   "reason": "下向きだが円側に植田講演、ユーロ側にラガルド講演と両方にイベントリスク"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "方向が弱く、植田講演で円が動く恐れ"
+  }
+ }
+}
