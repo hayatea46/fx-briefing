@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-01",
+ "generated_jst": "2026-12-01 07:55",
+ "pairs": {
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "上昇の流れはあるが、政府の為替介入への警戒が強い水準に近く、急落の恐れがあるため見送り"
+  },
+  "EURUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向き。19:00のユーロ圏物価指標の前後は注意"
+  },
+  "GBPUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向きで、大きな予定も少ない"
+  },
+  "AUDUSD": {
+   "direction": "WAIT",
+   "reason": "下向きだが17:15の豪中銀総裁発言で急に動く恐れがあり見送り"
+  },
+  "EURJPY": {
+   "direction": "SHORT",
+   "reason": "下向きが続き、円高方向のニュースも追い風になりやすい"
+  },
+  "GBPJPY": {
+   "direction": "SHORT",
+   "reason": "下向きが続き、円高方向のニュースも追い風になりやすい"
+  }
+ }
+}
