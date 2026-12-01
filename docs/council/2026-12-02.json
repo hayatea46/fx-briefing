@@ -1,0 +1,12 @@
+{
+ "trade_day": "2026-12-02",
+ "generated_jst": "2026-12-02 07:58",
+ "pairs": {
+  "USDJPY": {"direction": "WAIT", "reason": "米金利上昇と上昇トレンドは買い材料だが、大台接近で円買い介入への警戒があり、夜の推奨もRR不足"},
+  "EURUSD": {"direction": "SHORT", "reason": "日足・4時間足とも下降で揃う。17:40のラガルド総裁発言で振れる可能性には注意"},
+  "GBPUSD": {"direction": "SHORT", "reason": "下降トレンド継続で夜の推奨も維持。反対意見役も強い見送り理由は見つけられず"},
+  "AUDUSD": {"direction": "WAIT", "reason": "朝はショートだが、豪GDP発表で流れが変わり得るうえ、夜の判定で1時間足が揃わず弱まった"},
+  "EURJPY": {"direction": "WAIT", "reason": "朝の方向なし。上昇トレンド線と下降基調が混在"},
+  "GBPJPY": {"direction": "WAIT", "reason": "朝の方向なし。上昇トレンド線と下降基調が混在"}
+ }
+}
