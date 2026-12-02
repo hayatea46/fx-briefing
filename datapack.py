@@ -421,6 +421,32 @@ def bars_of_day(h1: pd.DataFrame, trade_day: str) -> pd.DataFrame:
     return h1[lab == pd.Timestamp(trade_day)]
 
 
+def paper_trade(m: dict, bars: pd.DataFrame, created_utc: str | None, name: str) -> dict | None:
+    """紙上トレード：朝の価格で朝の方向へエントリー、撤退ラインで損切り、触れなければNYクローズで決済。
+    結果はR（損切り＝-1R）。コストとして1回あたり paper_cost_pips を差し引く。
+    同じ1時間足の中の順番は分からないので、損切りに触れた足は損切り扱い（甘く見ない）"""
+    entry, sl = m.get("price"), m.get("invalid_level")
+    if entry is None or sl is None:
+        return None
+    risk = abs(entry - sl)
+    if risk <= 0:
+        return None
+    if created_utc:
+        bars = bars[bars.index >= pd.Timestamp(created_utc).floor("h")]
+    if bars.empty:
+        return None
+    sign = 1 if m["bias"] == "LONG" else -1
+    exit_px, how = float(bars["Close"].iloc[-1]), "NYクローズ"
+    for _, b in bars.iterrows():
+        if (sign > 0 and b.Low <= sl) or (sign < 0 and b.High >= sl):
+            exit_px, how = sl, "損切り"
+            break
+    cost = CFG.get("paper_cost_pips", 1.5) * pip_size(name)
+    r = ((exit_px - entry) * sign - cost) / risk
+    return {"entry": entry, "sl": sl, "exit": round(exit_px, 6), "exit_by": how, "r": round(r, 2),
+            "risk_pips": round(risk / pip_size(name), 1)}
+
+
 def review_day(state: dict, data: dict) -> dict:
     """前の取引日の答え合わせ：朝の方向（NYクローズまで）と夜の推奨（利確/損切りどちらが先か）"""
     day = state["trade_day"]
@@ -436,7 +462,8 @@ def review_day(state: dict, data: dict) -> dict:
         sign = 1 if m["bias"] == "LONG" else -1
         res = "判定外" if abs(move) < thr else ("的中" if move * sign > 0 else "外れ")
         st = m.get("strength") or ("強" if abs(m.get("score", 0)) >= 4 else "弱")
-        morning.append({"symbol": name, "bias": m["bias"], "strength": st, "result": res})
+        morning.append({"symbol": name, "bias": m["bias"], "strength": st, "result": res,
+                        "paper": paper_trade(m, bars, state.get("created_utc"), name)})
     for r in state.get("night_recs", []):
         if r["symbol"] not in data:
             continue
@@ -532,6 +559,16 @@ def track_record(trade_day: str, data: dict) -> dict:
             continue
         out["days"] += 1
         for x in rv["morning"]:
+            pp = x.get("paper")
+            if pp:
+                pt = out.setdefault("paper", {"n": 0, "win": 0, "sum_r": 0.0, "stop": 0,
+                                              "強": {"n": 0, "sum_r": 0.0}, "弱": {"n": 0, "sum_r": 0.0}})
+                pt["n"] += 1
+                pt["win"] += 1 if pp["r"] > 0 else 0
+                pt["stop"] += 1 if pp["exit_by"] == "損切り" else 0
+                pt["sum_r"] = round(pt["sum_r"] + pp["r"], 2)
+                pt[x["strength"]]["n"] += 1
+                pt[x["strength"]]["sum_r"] = round(pt[x["strength"]]["sum_r"] + pp["r"], 2)
             if x["result"] == "的中":
                 out[x["strength"]]["hit"] += 1
             elif x["result"] == "外れ":
@@ -540,6 +577,25 @@ def track_record(trade_day: str, data: dict) -> dict:
         n = out[k]["hit"] + out[k]["miss"]
         out[k]["n"] = n
         out[k]["rate_pct"] = round(out[k]["hit"] / n * 100) if n else None
+    return out
+
+
+def paper_lines(rv: dict | None, tr: dict | None) -> list:
+    yen = lambda r: round(r * CFG["equity_jpy"] * CFG["risk_pct"] / 100)
+    out = []
+    if rv:
+        ps = [(x["symbol"], x["paper"]) for x in rv["morning"] if x.get("paper")]
+        if ps:
+            total = round(sum(p["r"] for _, p in ps), 2)
+            out.append("［紙上トレード：朝の方向に朝エントリー・撤退ラインで損切り・NYクローズで決済・コスト込み］")
+            out.append("  前日：" + "／".join(f"{s} {p['r']:+.2f}R（{p['exit_by']}）" for s, p in ps)
+                       + f"　合計 {total:+.2f}R（約{yen(total):+,}円）")
+    pt = (tr or {}).get("paper")
+    if pt and pt["n"]:
+        avg = pt["sum_r"] / pt["n"]
+        st = "／".join(f"{k} {pt[k]['sum_r']:+.2f}R（{pt[k]['n']}件）" for k in ("強", "弱") if pt[k]["n"])
+        out.append(f"  累計（{tr['days']}日・{pt['n']}件）：{pt['sum_r']:+.2f}R（約{yen(pt['sum_r']):+,}円）・勝率{round(pt['win'] / pt['n'] * 100)}%"
+                   f"・損切り{pt['stop']}件・1件平均{avg:+.2f}R　内訳 {st}")
     return out
 
 
@@ -642,6 +698,7 @@ def build_text(pack: dict) -> str:
                 lines.append(f"・{p['symbol']}：{bias_label(m)}　点数{m['score']:+d}／撤退ライン {fmt(p, m['invalid_level'])}")
         lines += draw_lines(pack)
         lines += schedule_lines(pack, False) + review_lines(pack.get("review")) + track_lines(pack.get("track"))
+        lines += paper_lines(pack.get("review"), pack.get("track"))
     else:
         live = [p for p in pairs if p["night"]["status"] in ("維持", "弱まった")]
         recs = [p for p in pairs if p["night"]["side"] != "WAIT"]
@@ -676,6 +733,10 @@ def push(title: str, text: str) -> str:
     if not topic:
         print("ntfy: NTFY_TOPIC が空のため通知しません（GitHubのSecretsを確認）")
         return "skip: NTFY_TOPIC empty"
+    # ntfyは本文4,096バイトを超えると普通の通知にならないので、超えそうなら後ろを切る（全文はリポジトリに残る）
+    if len(text.encode()) > 3800:
+        cut = text.encode()[:3700].decode(errors="ignore")
+        text = cut.rsplit("\n", 1)[0] + "\n…（長いので省略。全文は docs/ の最新ファイル）"
     body = json.dumps({"topic": topic, "title": title, "message": text}).encode()
     last = ""
     for i in range(3):

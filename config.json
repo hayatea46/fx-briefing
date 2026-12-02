@@ -60,5 +60,6 @@
   "us10y": "^TNX"
  },
  "daily_stop_streak": 3,
- "daily_stop_pct": 3
+ "daily_stop_pct": 3,
+ "paper_cost_pips": 1.5
 }
