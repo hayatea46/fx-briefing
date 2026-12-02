@@ -1,0 +1,7 @@
+{"trade_day":"2026-12-03","generated_jst":"2026-12-03 07:55","pairs":{
+"EURUSD":{"direction":"SHORT","reason":"日足・4時間足とも下向きで揃っている。今日は大きな指標予定なし"},
+"USDJPY":{"direction":"WAIT","reason":"流れは上向きだが160円台で円買い介入への警戒が強く、急落リスクがあるため反対意見役が見送りを主張"},
+"GBPUSD":{"direction":"SHORT","reason":"日足・4時間足とも下向きで揃っている"},
+"EURJPY":{"direction":"SHORT","reason":"下向きが揃った。円が絡むため介入時は円高方向に動きやすく、方向とは矛盾しない"},
+"AUDUSD":{"direction":"WAIT","reason":"強さが弱で、新しく上向きのトレンド線が出ており流れがはっきりしない"},
+"GBPJPY":{"direction":"WAIT","reason":"強さが弱で、昨日の朝は方向なし。根拠が薄い"}}}
