@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-04",
+ "generated_jst": "2026-12-04 07:55",
+ "pairs": {
+  "EURUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向きで揃う。雇用統計の前後は入らない前提"
+  },
+  "GBPUSD": {
+   "direction": "SHORT",
+   "reason": "下向きの流れが続く。雇用統計の前後は避ける"
+  },
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "上向きだが円買い介入が意識される水準で、雇用統計の急変リスクも重なる"
+  },
+  "EURJPY": {
+   "direction": "SHORT",
+   "reason": "下向きの新しいトレンド線ができ流れが明確"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "下向きだが条件に合うトレンド線がなく、根拠が一段弱い"
+  },
+  "AUDUSD": {
+   "direction": "SHORT",
+   "reason": "上昇トレンド線を割り、下向きの線に切り替わった"
+  }
+ }
+}
