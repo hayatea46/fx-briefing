@@ -1,7 +1,7 @@
 {
  "mode": "morning",
- "trade_day": "2026-12-03",
- "generated_jst": "2026-12-03 07:46",
+ "trade_day": "2026-12-04",
+ "generated_jst": "2026-12-04 07:46",
  "slot_jst": null,
  "equity_jpy": 30000,
  "risk_pct": 1.0,
@@ -14,53 +14,101 @@
  "peak_stop_jpy": 4500,
  "macro": {
   "dxy": {
-   "now": 104.825,
-   "prev_close": 104.84,
-   "chg": -0.015
+   "now": 105.051,
+   "prev_close": 105.045,
+   "chg": 0.006
   },
   "us10y": {
    "now": 5.076,
-   "prev_close": 5.054,
-   "chg": 0.022
+   "prev_close": 5.076,
+   "chg": 0.0
   }
  },
  "events": [
   {
-   "iso": "2026-12-03T09:00:00+00:00",
-   "time_jst": "12-03 18:00",
-   "currency": "EUR",
-   "impact": "Medium",
-   "title": "ECB President Lagarde Speaks",
-   "forecast": "",
-   "previous": ""
+   "iso": "2026-12-04T13:30:00+00:00",
+   "time_jst": "12-04 22:30",
+   "currency": "USD",
+   "impact": "High",
+   "title": "Average Hourly Earnings m/m",
+   "forecast": "0.3%",
+   "previous": "0.4%"
   },
   {
-   "iso": "2026-12-03T15:00:00+00:00",
-   "time_jst": "12-04 00:00",
+   "iso": "2026-12-04T13:30:00+00:00",
+   "time_jst": "12-04 22:30",
+   "currency": "USD",
+   "impact": "High",
+   "title": "Non-Farm Employment Change",
+   "forecast": "92K",
+   "previous": "165K"
+  },
+  {
+   "iso": "2026-12-04T13:30:00+00:00",
+   "time_jst": "12-04 22:30",
+   "currency": "USD",
+   "impact": "High",
+   "title": "Unemployment Rate",
+   "forecast": "4.1%",
+   "previous": "4.1%"
+  },
+  {
+   "iso": "2026-12-04T15:00:00+00:00",
+   "time_jst": "12-05 00:00",
    "currency": "USD",
    "impact": "Medium",
-   "title": "ISM Services PMI",
-   "forecast": "54.6",
-   "previous": "54.5"
+   "title": "Prelim UoM Consumer Sentiment",
+   "forecast": "53.4",
+   "previous": "51.0"
+  },
+  {
+   "iso": "2026-12-04T15:00:00+00:00",
+   "time_jst": "12-05 00:00",
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "Prelim UoM Inflation Expectations",
+   "forecast": "",
+   "previous": "4.3%"
   }
  ],
  "schedule": [
   {
-   "iso": "2026-12-03T14:30:00+00:00",
-   "time_jst": "12-03 23:30",
+   "iso": "2026-12-04T13:30:00+00:00",
+   "time_jst": "12-04 22:30",
+   "kind": "event",
+   "title": "USD Average Hourly Earnings m/m",
+   "no_entry": "22:15〜22:45"
+  },
+  {
+   "iso": "2026-12-04T13:30:00+00:00",
+   "time_jst": "12-04 22:30",
+   "kind": "event",
+   "title": "USD 雇用統計(非農業部門)",
+   "no_entry": "22:15〜22:45"
+  },
+  {
+   "iso": "2026-12-04T13:30:00+00:00",
+   "time_jst": "12-04 22:30",
+   "kind": "event",
+   "title": "USD 失業率",
+   "no_entry": "22:15〜22:45"
+  },
+  {
+   "iso": "2026-12-04T14:30:00+00:00",
+   "time_jst": "12-04 23:30",
    "title": "NY株式市場オープン（値動きが出やすい）",
    "kind": "session"
   },
   {
-   "iso": "2026-12-03T16:00:00+00:00",
-   "time_jst": "12-04 01:00",
+   "iso": "2026-12-04T16:00:00+00:00",
+   "time_jst": "12-05 01:00",
    "title": "ロンドンフィックス（急な値動きに注意）",
    "kind": "session"
   }
  ],
  "warnings": [],
  "review": {
-  "trade_day": "2026-12-02",
+  "trade_day": "2026-12-03",
   "morning": [
    {
     "symbol": "USDJPY",
@@ -68,12 +116,12 @@
     "strength": "強",
     "result": "判定外",
     "paper": {
-     "entry": 160.771,
-     "sl": 159.502,
-     "exit": 160.804001,
-     "exit_by": "NYクローズ",
-     "r": 0.01,
-     "risk_pips": 126.9
+     "entry": 160.758,
+     "sl": 160.415,
+     "exit": 160.415,
+     "exit_by": "損切り",
+     "r": -1.04,
+     "risk_pips": 34.3
     }
    },
    {
@@ -82,40 +130,68 @@
     "strength": "強",
     "result": "的中",
     "paper": {
-     "entry": 1.08613,
-     "sl": 1.09278,
-     "exit": 1.084011,
+     "entry": 1.08413,
+     "sl": 1.08755,
+     "exit": 1.082134,
      "exit_by": "NYクローズ",
-     "r": 0.3,
-     "risk_pips": 66.5
+     "r": 0.54,
+     "risk_pips": 34.2
     }
    },
    {
     "symbol": "GBPUSD",
     "bias": "SHORT",
     "strength": "強",
-    "result": "判定外",
+    "result": "的中",
     "paper": {
-     "entry": 1.30173,
-     "sl": 1.30919,
-     "exit": 1.301287,
+     "entry": 1.30159,
+     "sl": 1.30356,
+     "exit": 1.297118,
      "exit_by": "NYクローズ",
-     "r": 0.04,
-     "risk_pips": 74.6
+     "r": 2.19,
+     "risk_pips": 19.7
     }
    },
    {
     "symbol": "AUDUSD",
     "bias": "SHORT",
-    "strength": "強",
-    "result": "外れ",
+    "strength": "弱",
+    "result": "的中",
     "paper": {
-     "entry": 0.66243,
-     "sl": 0.66636,
-     "exit": 0.664364,
+     "entry": 0.66436,
+     "sl": 0.66511,
+     "exit": 0.662822,
      "exit_by": "NYクローズ",
-     "r": -0.53,
-     "risk_pips": 39.3
+     "r": 1.85,
+     "risk_pips": 7.5
+    }
+   },
+   {
+    "symbol": "EURJPY",
+    "bias": "SHORT",
+    "strength": "強",
+    "result": "判定外",
+    "paper": {
+     "entry": 174.207,
+     "sl": 175.474,
+     "exit": 174.018005,
+     "exit_by": "NYクローズ",
+     "r": 0.14,
+     "risk_pips": 126.7
+    }
+   },
+   {
+    "symbol": "GBPJPY",
+    "bias": "SHORT",
+    "strength": "弱",
+    "result": "的中",
+    "paper": {
+     "entry": 209.151,
+     "sl": 210.419,
+     "exit": 208.645996,
+     "exit_by": "NYクローズ",
+     "r": 0.39,
+     "risk_pips": 126.8
     }
    }
   ],
@@ -127,13 +203,13 @@
     "result": "未到達"
    },
    {
-    "symbol": "GBPUSD",
+    "symbol": "AUDUSD",
     "side": "SHORT",
     "time_jst": "20:03",
-    "result": "損切り"
+    "result": "未到達"
    },
    {
-    "symbol": "AUDUSD",
+    "symbol": "EURJPY",
     "side": "SHORT",
     "time_jst": "20:03",
     "result": "損切り"
@@ -142,40 +218,28 @@
     "symbol": "EURUSD",
     "side": "SHORT",
     "time_jst": "21:03",
-    "result": "未到達"
+    "result": "利確"
    },
    {
-    "symbol": "GBPUSD",
+    "symbol": "AUDUSD",
     "side": "SHORT",
     "time_jst": "21:03",
     "result": "未到達"
    },
    {
-    "symbol": "EURUSD",
+    "symbol": "EURJPY",
     "side": "SHORT",
-    "time_jst": "22:03",
-    "result": "未到達"
-   },
-   {
-    "symbol": "AUDUSD",
-    "side": "SHORT",
-    "time_jst": "22:03",
+    "time_jst": "21:03",
     "result": "損切り"
    },
    {
     "symbol": "EURUSD",
     "side": "SHORT",
-    "time_jst": "23:03",
-    "result": "損切り"
+    "time_jst": "22:03",
+    "result": "利確"
    },
    {
-    "symbol": "GBPUSD",
-    "side": "SHORT",
-    "time_jst": "23:03",
-    "result": "未到達"
-   },
-   {
-    "symbol": "AUDUSD",
+    "symbol": "EURUSD",
     "side": "SHORT",
     "time_jst": "23:03",
     "result": "損切り"
@@ -184,48 +248,36 @@
     "symbol": "EURUSD",
     "side": "SHORT",
     "time_jst": "00:03",
-    "result": "未到達"
-   },
-   {
-    "symbol": "GBPUSD",
-    "side": "SHORT",
-    "time_jst": "00:03",
-    "result": "未到達"
-   },
-   {
-    "symbol": "EURUSD",
-    "side": "SHORT",
-    "time_jst": "01:03",
-    "result": "未到達"
+    "result": "損切り"
    }
   ]
  },
  "track": {
   "強": {
-   "hit": 12,
+   "hit": 14,
    "miss": 9,
-   "n": 21,
-   "rate_pct": 57
+   "n": 23,
+   "rate_pct": 61
   },
   "弱": {
-   "hit": 6,
+   "hit": 8,
    "miss": 1,
-   "n": 7,
-   "rate_pct": 86
+   "n": 9,
+   "rate_pct": 89
   },
-  "days": 8,
+  "days": 9,
   "paper": {
-   "n": 45,
-   "win": 21,
-   "sum_r": 2.56,
-   "stop": 16,
+   "n": 51,
+   "win": 26,
+   "sum_r": 6.63,
+   "stop": 17,
    "強": {
-    "n": 26,
-    "sum_r": 6.46
+    "n": 30,
+    "sum_r": 8.29
    },
    "弱": {
-    "n": 19,
-    "sum_r": -3.9
+    "n": 21,
+    "sum_r": -1.66
    }
   }
  },
@@ -234,67 +286,67 @@
    "symbol": "EURUSD",
    "digits": 5,
    "source": "yfinance",
-   "price": 1.08413,
-   "last_bar_jst": "2026-12-03 07:00",
+   "price": 1.08202,
+   "last_bar_jst": "2026-12-04 07:00",
    "stale": false,
-   "atr_d1": 0.00631,
-   "atr_h1": 0.00092,
+   "atr_d1": 0.00612,
+   "atr_h1": 0.00097,
    "range_used_pct": 11.0,
-   "range_left": 56.0,
-   "ema20_h1": 1.08541,
-   "ema75_h1": 1.08857,
-   "ema200_h1": 1.09297,
-   "ema20_h4": 1.08903,
-   "ema75_h4": 1.09593,
-   "ema200_h4": 1.10739,
+   "range_left": 54.2,
+   "ema20_h1": 1.08258,
+   "ema75_h1": 1.08572,
+   "ema200_h1": 1.09076,
+   "ema20_h4": 1.08621,
+   "ema75_h4": 1.094,
+   "ema200_h4": 1.10596,
    "trend_h1": -2,
    "trend_h4": -2,
    "trend_score": -4,
    "levels": {
-    "prev_high": 1.08755,
-    "prev_low": 1.08354,
-    "today_high": 1.08472,
-    "today_low": 1.08401,
+    "prev_high": 1.08472,
+    "prev_low": 1.08108,
+    "today_high": 1.08237,
+    "today_low": 1.08167,
     "prev_week_high": 1.10084,
     "prev_week_low": 1.08849,
-    "pivot": 1.08503,
-    "r1": 1.08653,
-    "s1": 1.08252,
-    "r2": 1.08904,
-    "s2": 1.08103,
+    "pivot": 1.08264,
+    "r1": 1.08421,
+    "s1": 1.08057,
+    "r2": 1.08628,
+    "s2": 1.07901,
     "round_below": 1.08,
     "round_above": 1.085,
     "major0": 1.08849,
     "major1": 1.11136
    },
    "long": {
-    "zone_lo": 1.08401,
-    "zone_hi": 1.08424,
-    "sl": 1.08355,
+    "zone_lo": 1.08167,
+    "zone_hi": 1.08191,
+    "sl": 1.08118,
     "base_level": "today_low",
-    "entry_mode": "now",
-    "dist_pips": 0.0,
-    "tp": 1.08472,
-    "tp_level": "today_high",
-    "rr": 1.03,
-    "dist_atr": 0.0,
+    "entry_mode": "wait",
+    "dist_pips": 1.1,
+    "tp": 1.08264,
+    "tp_level": "pivot",
+    "rr": 1.41,
+    "dist_atr": 0.11,
     "lots": 0.03
    },
    "short": {
-    "zone_lo": 1.08449,
-    "zone_hi": 1.08472,
-    "sl": 1.08518,
+    "zone_lo": 1.08213,
+    "zone_hi": 1.08237,
+    "sl": 1.08285,
     "base_level": "today_high",
     "entry_mode": "wait",
-    "dist_pips": 3.6,
-    "tp": 1.08401,
-    "tp_level": "today_low",
-    "rr": 1.03,
-    "dist_atr": 0.39,
+    "dist_pips": 1.1,
+    "tp": 1.08108,
+    "tp_level": "prev_low",
+    "rr": 1.92,
+    "dist_atr": 0.11,
     "lots": 0.03
    },
-   "code_side": "WAIT",
-   "score": 0,
+   "code_side": "SHORT",
+   "score": 6,
    "lines": {
     "horizontal": [
      1.088495,
@@ -311,37 +363,406 @@
      "t2_jst": "11/27 21:00"
     }
    },
-   "trend_now": 1.09524,
+   "trend_now": 1.09462,
+   "trend_broken": false,
+   "line_changes": null,
+   "morning": {
+    "bias": "SHORT",
+    "strength": "強",
+    "note": "",
+    "price": 1.08202,
+    "score": -5,
+    "d1_trend": -2,
+    "h4_trend": -2,
+    "structure": -1,
+    "invalid_level": 1.08472,
+    "prev_day": {
+     "Open": 1.08401,
+     "High": 1.08472,
+     "Low": 1.08108,
+     "Close": 1.08213
+    },
+    "ema20_d1": 1.09768,
+    "ema75_d1": 1.12044
+   },
+   "night": {
+    "status": "維持",
+    "side": "SHORT",
+    "reason": ""
+   }
+  },
+  {
+   "symbol": "GBPUSD",
+   "digits": 5,
+   "source": "yfinance",
+   "price": 1.29717,
+   "last_bar_jst": "2026-12-04 07:00",
+   "stale": false,
+   "atr_d1": 0.00699,
+   "atr_h1": 0.00113,
+   "range_used_pct": 13.0,
+   "range_left": 61.0,
+   "ema20_h1": 1.29789,
+   "ema75_h1": 1.30119,
+   "ema200_h1": 1.30606,
+   "ema20_h4": 1.3017,
+   "ema75_h4": 1.30945,
+   "ema200_h4": 1.3199,
+   "trend_h1": -2,
+   "trend_h4": -2,
+   "trend_score": -4,
+   "levels": {
+    "prev_high": 1.30183,
+    "prev_low": 1.29544,
+    "today_high": 1.29747,
+    "today_low": 1.29658,
+    "prev_week_high": 1.31442,
+    "prev_week_low": 1.30115,
+    "pivot": 1.29813,
+    "r1": 1.30082,
+    "s1": 1.29443,
+    "r2": 1.30452,
+    "s2": 1.29174,
+    "round_below": 1.295,
+    "round_above": 1.3,
+    "major0": 1.30115,
+    "major1": 1.31389,
+    "major2": 1.31813,
+    "major3": 1.3274
+   },
+   "long": {
+    "zone_lo": 1.29658,
+    "zone_hi": 1.29686,
+    "sl": 1.29601,
+    "base_level": "today_low",
+    "entry_mode": "wait",
+    "dist_pips": 3.1,
+    "tp": 1.29747,
+    "tp_level": "today_high",
+    "rr": 1.06,
+    "dist_atr": 0.27,
+    "lots": 0.02
+   },
+   "short": {
+    "zone_lo": 1.29719,
+    "zone_hi": 1.29747,
+    "sl": 1.29804,
+    "base_level": "today_high",
+    "entry_mode": "wait",
+    "dist_pips": 0.2,
+    "tp": 1.29658,
+    "tp_level": "today_low",
+    "rr": 1.06,
+    "dist_atr": 0.02,
+    "lots": 0.02
+   },
+   "code_side": "WAIT",
+   "score": 0,
+   "lines": {
+    "horizontal": [
+     1.301152,
+     1.313888,
+     1.318131,
+     1.327404
+    ],
+    "trend": {
+     "kind": "down",
+     "t1": "2026-11-30T09:00:00+00:00",
+     "p1": 1.30921,
+     "t2": "2026-12-01T10:00:00+00:00",
+     "p2": 1.30919,
+     "slope": -6.866455078125e-07,
+     "t1_jst": "11/30 18:00",
+     "t2_jst": "12/01 19:00"
+    }
+   },
+   "trend_now": 1.30915,
+   "trend_broken": false,
+   "line_changes": null,
+   "morning": {
+    "bias": "SHORT",
+    "strength": "強",
+    "note": "",
+    "price": 1.29717,
+    "score": -5,
+    "d1_trend": -2,
+    "h4_trend": -2,
+    "structure": -1,
+    "invalid_level": 1.30183,
+    "prev_day": {
+     "Open": 1.30129,
+     "High": 1.30183,
+     "Low": 1.29544,
+     "Close": 1.29712
+    },
+    "ema20_d1": 1.31328,
+    "ema75_d1": 1.32795
+   },
+   "night": {
+    "status": "維持",
+    "side": "WAIT",
+    "reason": "RRが1.5未満"
+   }
+  },
+  {
+   "symbol": "EURJPY",
+   "digits": 3,
+   "source": "yfinance",
+   "price": 173.976,
+   "last_bar_jst": "2026-12-04 07:00",
+   "stale": false,
+   "atr_d1": 1.121,
+   "atr_h1": 0.203,
+   "range_used_pct": 27.0,
+   "range_left": 81.9,
+   "ema20_h1": 173.95,
+   "ema75_h1": 174.201,
+   "ema200_h1": 174.441,
+   "ema20_h4": 174.229,
+   "ema75_h4": 174.684,
+   "ema200_h4": 175.808,
+   "trend_h1": -1,
+   "trend_h4": -2,
+   "trend_score": -3,
+   "levels": {
+    "prev_high": 174.378,
+    "prev_low": 173.43,
+    "today_high": 174.05,
+    "today_low": 173.748,
+    "prev_week_high": 175.046,
+    "prev_week_low": 172.942,
+    "pivot": 173.942,
+    "r1": 174.454,
+    "s1": 173.506,
+    "r2": 174.89,
+    "s2": 172.994,
+    "round_below": 173.5,
+    "round_above": 174.0,
+    "major0": 172.942,
+    "major1": 175.065,
+    "major2": 176.15,
+    "major3": 177.84
+   },
+   "long": {
+    "zone_lo": 173.942,
+    "zone_hi": 173.993,
+    "sl": 173.84,
+    "base_level": "pivot",
+    "entry_mode": "now",
+    "dist_pips": 0.0,
+    "tp": 174.378,
+    "tp_level": "prev_high",
+    "rr": 3.24,
+    "dist_atr": 0.0,
+    "lots": 0.02
+   },
+   "short": {
+    "zone_lo": 173.949,
+    "zone_hi": 174.0,
+    "sl": 174.102,
+    "base_level": "round_above",
+    "entry_mode": "now",
+    "dist_pips": 0.0,
+    "tp": 173.748,
+    "tp_level": "today_low",
+    "rr": 1.79,
+    "dist_atr": 0.0,
+    "lots": 0.02
+   },
+   "code_side": "SHORT",
+   "score": 5,
+   "lines": {
+    "horizontal": [
+     172.942001,
+     175.065002,
+     176.149994,
+     177.839996
+    ],
+    "trend": {
+     "kind": "down",
+     "t1": "2026-12-02T22:00:00+00:00",
+     "p1": 174.378,
+     "t2": "2026-12-03T16:00:00+00:00",
+     "p2": 174.122,
+     "slope": -0.014222886827256944,
+     "t1_jst": "12/03 07:00",
+     "t2_jst": "12/04 01:00"
+    }
+   },
+   "trend_now": 174.037,
    "trend_broken": false,
    "line_changes": {
     "first": false,
     "add_h": [],
-    "remove_h": [
-     1.11657
-    ],
-    "add_t": null,
+    "remove_h": [],
+    "add_t": {
+     "kind": "down",
+     "t1": "2026-12-02T22:00:00+00:00",
+     "p1": 174.378,
+     "t2": "2026-12-03T16:00:00+00:00",
+     "p2": 174.122,
+     "slope": -0.014222886827256944,
+     "t1_jst": "12/03 07:00",
+     "t2_jst": "12/04 01:00"
+    },
     "remove_t": false,
-    "keep_broken": null,
+    "keep_broken": {
+     "kind": "up",
+     "t1": "2026-11-30T22:00:00+00:00",
+     "p1": 173.568,
+     "t2": "2026-12-01T15:00:00+00:00",
+     "p2": 173.667,
+     "slope": 0.00582436954273897,
+     "t1_jst": "12/01 07:00",
+     "t2_jst": "12/02 00:00",
+     "broken_day": "2026-12-04"
+    },
     "expire_broken": []
    },
    "morning": {
     "bias": "SHORT",
     "strength": "強",
     "note": "",
-    "price": 1.08413,
+    "price": 173.976,
     "score": -5,
     "d1_trend": -2,
     "h4_trend": -2,
     "structure": -1,
-    "invalid_level": 1.08755,
+    "invalid_level": 174.378,
     "prev_day": {
-     "Open": 1.08625,
-     "High": 1.08755,
-     "Low": 1.08354,
-     "Close": 1.08401
+     "Open": 174.282,
+     "High": 174.378,
+     "Low": 173.43,
+     "Close": 174.018
     },
-    "ema20_d1": 1.09932,
-    "ema75_d1": 1.12148
+    "ema20_d1": 174.995,
+    "ema75_d1": 177.769
+   },
+   "night": {
+    "status": "維持",
+    "side": "SHORT",
+    "reason": ""
+   }
+  },
+  {
+   "symbol": "GBPJPY",
+   "digits": 3,
+   "source": "yfinance",
+   "price": 208.624,
+   "last_bar_jst": "2026-12-04 07:00",
+   "stale": false,
+   "atr_d1": 1.398,
+   "atr_h1": 0.256,
+   "range_used_pct": 27.0,
+   "range_left": 102.6,
+   "ema20_h1": 208.589,
+   "ema75_h1": 208.818,
+   "ema200_h1": 208.92,
+   "ema20_h4": 208.837,
+   "ema75_h4": 209.136,
+   "ema200_h4": 209.871,
+   "trend_h1": -1,
+   "trend_h4": -2,
+   "trend_score": -3,
+   "levels": {
+    "prev_high": 209.327,
+    "prev_low": 207.842,
+    "today_high": 208.73,
+    "today_low": 208.358,
+    "prev_week_high": 209.486,
+    "prev_week_low": 206.873,
+    "pivot": 208.605,
+    "r1": 209.368,
+    "s1": 207.883,
+    "r2": 210.09,
+    "s2": 207.12,
+    "round_below": 208.5,
+    "round_above": 209.0,
+    "major0": 207.083,
+    "major1": 208.189,
+    "major2": 209.114,
+    "major3": 209.516,
+    "major4": 210.201,
+    "major5": 211.179
+   },
+   "long": {
+    "zone_lo": 208.605,
+    "zone_hi": 208.669,
+    "sl": 208.477,
+    "base_level": "pivot",
+    "entry_mode": "now",
+    "dist_pips": 0.0,
+    "tp": 209.0,
+    "tp_level": "round_above",
+    "rr": 2.27,
+    "dist_atr": 0.0,
+    "lots": 0.01
+   },
+   "short": {
+    "zone_lo": 208.666,
+    "zone_hi": 208.73,
+    "sl": 208.858,
+    "base_level": "today_high",
+    "entry_mode": "wait",
+    "dist_pips": 4.2,
+    "tp": 208.5,
+    "tp_level": "round_below",
+    "rr": 1.24,
+    "dist_atr": 0.16,
+    "lots": 0.01
+   },
+   "code_side": "WAIT",
+   "score": 0,
+   "lines": {
+    "horizontal": [
+     207.082993,
+     208.188995,
+     209.113998,
+     209.516006,
+     210.201004,
+     211.179001
+    ],
+    "trend": null
+   },
+   "trend_now": null,
+   "trend_broken": false,
+   "line_changes": {
+    "first": false,
+    "add_h": [],
+    "remove_h": [],
+    "add_t": null,
+    "remove_t": false,
+    "keep_broken": {
+     "kind": "up",
+     "t1": "2026-11-30T22:00:00+00:00",
+     "p1": 207.874,
+     "t2": "2026-12-01T15:00:00+00:00",
+     "p2": 208.111,
+     "slope": 0.013941147748161764,
+     "t1_jst": "12/01 07:00",
+     "t2_jst": "12/02 00:00",
+     "broken_day": "2026-12-04"
+    },
+    "expire_broken": []
+   },
+   "morning": {
+    "bias": "SHORT",
+    "strength": "強",
+    "note": "",
+    "price": 208.624,
+    "score": -5,
+    "d1_trend": -2,
+    "h4_trend": -2,
+    "structure": -1,
+    "invalid_level": 209.327,
+    "prev_day": {
+     "Open": 209.201,
+     "High": 209.327,
+     "Low": 207.842,
+     "Close": 208.646
+    },
+    "ema20_d1": 209.4,
+    "ema75_d1": 210.74
    },
    "night": {
     "status": "維持",
@@ -353,34 +774,34 @@
    "symbol": "USDJPY",
    "digits": 3,
    "source": "yfinance",
-   "price": 160.758,
-   "last_bar_jst": "2026-12-03 07:00",
+   "price": 160.87,
+   "last_bar_jst": "2026-12-04 07:00",
    "stale": false,
    "atr_d1": 0.864,
-   "atr_h1": 0.183,
-   "range_used_pct": 13.0,
-   "range_left": 75.3,
-   "ema20_h1": 160.872,
-   "ema75_h1": 160.31,
-   "ema200_h1": 159.779,
-   "ema20_h4": 160.249,
-   "ema75_h4": 159.557,
-   "ema200_h4": 158.918,
-   "trend_h1": 1,
+   "atr_h1": 0.191,
+   "range_used_pct": 18.0,
+   "range_left": 70.9,
+   "ema20_h1": 160.727,
+   "ema75_h1": 160.496,
+   "ema200_h1": 159.977,
+   "ema20_h4": 160.446,
+   "ema75_h4": 159.723,
+   "ema200_h4": 159.021,
+   "trend_h1": 2,
    "trend_h4": 2,
-   "trend_score": 3,
+   "trend_score": 4,
    "levels": {
-    "prev_high": 161.478,
-    "prev_low": 160.415,
-    "today_high": 160.846,
-    "today_low": 160.735,
+    "prev_high": 161.045,
+    "prev_low": 160.18,
+    "today_high": 160.901,
+    "today_low": 160.746,
     "prev_week_high": 159.595,
     "prev_week_low": 158.656,
-    "pivot": 160.899,
-    "r1": 161.383,
-    "s1": 160.32,
-    "r2": 161.962,
-    "s2": 159.836,
+    "pivot": 160.695,
+    "r1": 161.209,
+    "s1": 160.344,
+    "r2": 161.56,
+    "s2": 159.83,
     "round_below": 160.5,
     "round_above": 161.0,
     "major0": 157.249,
@@ -396,29 +817,29 @@
     "major10": 162.708
    },
    "long": {
-    "zone_lo": 160.735,
-    "zone_hi": 160.781,
-    "sl": 160.643,
+    "zone_lo": 160.746,
+    "zone_hi": 160.794,
+    "sl": 160.651,
     "base_level": "today_low",
-    "entry_mode": "now",
-    "dist_pips": 0.0,
-    "tp": 160.899,
-    "tp_level": "pivot",
-    "rr": 1.23,
-    "dist_atr": 0.0,
+    "entry_mode": "wait",
+    "dist_pips": 7.6,
+    "tp": 160.901,
+    "tp_level": "today_high",
+    "rr": 1.1,
+    "dist_atr": 0.4,
     "lots": 0.02
    },
    "short": {
-    "zone_lo": 160.8,
-    "zone_hi": 160.846,
-    "sl": 160.938,
+    "zone_lo": 160.853,
+    "zone_hi": 160.901,
+    "sl": 160.996,
     "base_level": "today_high",
-    "entry_mode": "wait",
-    "dist_pips": 4.2,
-    "tp": 160.5,
-    "tp_level": "round_below",
-    "rr": 2.82,
-    "dist_atr": 0.23,
+    "entry_mode": "now",
+    "dist_pips": 0.0,
+    "tp": 160.746,
+    "tp_level": "today_low",
+    "rr": 1.1,
+    "dist_atr": 0.0,
     "lots": 0.02
    },
    "code_side": "WAIT",
@@ -448,27 +869,27 @@
      "t2_jst": "11/27 11:00"
     }
    },
-   "trend_now": 159.403,
+   "trend_now": 159.474,
    "trend_broken": false,
    "line_changes": null,
    "morning": {
     "bias": "LONG",
     "strength": "強",
     "note": "",
-    "price": 160.758,
+    "price": 160.87,
     "score": 4,
     "d1_trend": 2,
     "h4_trend": 2,
     "structure": 0,
-    "invalid_level": 160.415,
+    "invalid_level": 160.18,
     "prev_day": {
-     "Open": 160.792,
-     "High": 161.478,
-     "Low": 160.415,
-     "Close": 160.804
+     "Open": 160.799,
+     "High": 161.045,
+     "Low": 160.18,
+     "Close": 160.859
     },
-    "ema20_d1": 159.34,
-    "ema75_d1": 158.67
+    "ema20_d1": 159.484,
+    "ema75_d1": 158.727
    },
    "night": {
     "status": "維持",
@@ -477,538 +898,143 @@
    }
   },
   {
-   "symbol": "GBPUSD",
+   "symbol": "AUDUSD",
    "digits": 5,
    "source": "yfinance",
-   "price": 1.30159,
-   "last_bar_jst": "2026-12-03 07:00",
+   "price": 0.66238,
+   "last_bar_jst": "2026-12-04 07:00",
    "stale": false,
-   "atr_d1": 0.00704,
-   "atr_h1": 0.001,
-   "range_used_pct": 9.0,
-   "range_left": 63.7,
-   "ema20_h1": 1.30186,
-   "ema75_h1": 1.30421,
-   "ema200_h1": 1.30827,
-   "ema20_h4": 1.30459,
-   "ema75_h4": 1.31139,
-   "ema200_h4": 1.32123,
+   "atr_d1": 0.00507,
+   "atr_h1": 0.00073,
+   "range_used_pct": 12.0,
+   "range_left": 44.5,
+   "ema20_h1": 0.6627,
+   "ema75_h1": 0.66316,
+   "ema200_h1": 0.66473,
+   "ema20_h4": 0.66324,
+   "ema75_h4": 0.66719,
+   "ema200_h4": 0.67903,
    "trend_h1": -2,
    "trend_h4": -2,
    "trend_score": -4,
    "levels": {
-    "prev_high": 1.30356,
-    "prev_low": 1.30024,
-    "today_high": 1.30159,
-    "today_low": 1.30093,
-    "prev_week_high": 1.31442,
-    "prev_week_low": 1.30115,
-    "pivot": 1.30169,
-    "r1": 1.30315,
-    "s1": 1.29983,
-    "r2": 1.30502,
-    "s2": 1.29837,
-    "round_below": 1.3,
-    "round_above": 1.305,
-    "major0": 1.30115,
-    "major1": 1.31389,
-    "major2": 1.31813,
-    "major3": 1.3274
-   },
-   "long": {
-    "zone_lo": 1.30159,
-    "zone_hi": 1.30184,
-    "sl": 1.30109,
-    "base_level": "today_high",
-    "entry_mode": "now",
-    "dist_pips": 0.0,
-    "tp": 1.30315,
-    "tp_level": "r1",
-    "rr": 2.3,
-    "dist_atr": 0.0,
-    "lots": 0.02
-   },
-   "short": {
-    "zone_lo": 1.30134,
-    "zone_hi": 1.30159,
-    "sl": 1.30209,
-    "base_level": "today_high",
-    "entry_mode": "now",
-    "dist_pips": 0.0,
-    "tp": 1.30024,
-    "tp_level": "prev_low",
-    "rr": 1.97,
-    "dist_atr": 0.0,
-    "lots": 0.02
-   },
-   "code_side": "SHORT",
-   "score": 6,
-   "lines": {
-    "horizontal": [
-     1.301152,
-     1.313888,
-     1.318131,
-     1.327404
-    ],
-    "trend": {
-     "kind": "down",
-     "t1": "2026-11-30T09:00:00+00:00",
-     "p1": 1.30921,
-     "t2": "2026-12-01T10:00:00+00:00",
-     "p2": 1.30919,
-     "slope": -6.866455078125e-07,
-     "t1_jst": "11/30 18:00",
-     "t2_jst": "12/01 19:00"
-    }
-   },
-   "trend_now": 1.30917,
-   "trend_broken": false,
-   "line_changes": {
-    "first": false,
-    "add_h": [],
-    "remove_h": [],
-    "add_t": null,
-    "remove_t": false,
-    "keep_broken": null,
-    "expire_broken": [
-     {
-      "kind": "down",
-      "t1": "2026-11-27T12:00:00+00:00",
-      "p1": 1.313508152961731,
-      "t2": "2026-11-30T09:00:00+00:00",
-      "p2": 1.3092089891433716,
-      "slope": -0.00021495819091796876,
-      "t1_jst": "11/27 21:00",
-      "t2_jst": "11/30 18:00",
-      "broken_day": "2026-12-02"
-     }
-    ]
-   },
-   "morning": {
-    "bias": "SHORT",
-    "strength": "強",
-    "note": "",
-    "price": 1.30159,
-    "score": -4,
-    "d1_trend": -2,
-    "h4_trend": -2,
-    "structure": 0,
-    "invalid_level": 1.30356,
-    "prev_day": {
-     "Open": 1.30169,
-     "High": 1.30356,
-     "Low": 1.30024,
-     "Close": 1.30129
-    },
-    "ema20_d1": 1.31498,
-    "ema75_d1": 1.32878
-   },
-   "night": {
-    "status": "維持",
-    "side": "SHORT",
-    "reason": ""
-   }
-  },
-  {
-   "symbol": "EURJPY",
-   "digits": 3,
-   "source": "yfinance",
-   "price": 174.207,
-   "last_bar_jst": "2026-12-03 07:00",
-   "stale": false,
-   "atr_d1": 1.135,
-   "atr_h1": 0.207,
-   "range_used_pct": 16.0,
-   "range_left": 95.0,
-   "ema20_h1": 174.558,
-   "ema75_h1": 174.453,
-   "ema200_h1": 174.579,
-   "ema20_h4": 174.47,
-   "ema75_h4": 174.813,
-   "ema200_h4": 175.923,
-   "trend_h1": 1,
-   "trend_h4": -2,
-   "trend_score": -1,
-   "levels": {
-    "prev_high": 175.474,
-    "prev_low": 174.243,
-    "today_high": 174.378,
-    "today_low": 174.193,
-    "prev_week_high": 175.046,
-    "prev_week_low": 172.942,
-    "pivot": 174.666,
-    "r1": 175.09,
-    "s1": 173.859,
-    "r2": 175.897,
-    "s2": 173.435,
-    "round_below": 174.0,
-    "round_above": 174.5,
-    "major0": 172.942,
-    "major1": 175.065,
-    "major2": 176.15,
-    "major3": 177.84
-   },
-   "long": {
-    "zone_lo": 174.193,
-    "zone_hi": 174.245,
-    "sl": 174.09,
-    "base_level": "today_low",
-    "entry_mode": "now",
-    "dist_pips": 0.0,
-    "tp": 174.378,
-    "tp_level": "today_high",
-    "rr": 1.23,
-    "dist_atr": 0.0,
-    "lots": 0.02
-   },
-   "short": {
-    "zone_lo": 174.191,
-    "zone_hi": 174.243,
-    "sl": 174.346,
-    "base_level": "prev_low",
-    "entry_mode": "now",
-    "dist_pips": 0.0,
-    "tp": 174.0,
-    "tp_level": "round_below",
-    "rr": 1.68,
-    "dist_atr": 0.0,
-    "lots": 0.02
-   },
-   "code_side": "WAIT",
-   "score": 0,
-   "lines": {
-    "horizontal": [
-     172.942001,
-     175.065002,
-     176.149994,
-     177.839996
-    ],
-    "trend": {
-     "kind": "up",
-     "t1": "2026-11-30T22:00:00+00:00",
-     "p1": 173.568,
-     "t2": "2026-12-01T15:00:00+00:00",
-     "p2": 173.667,
-     "slope": 0.00582436954273897,
-     "t1_jst": "12/01 07:00",
-     "t2_jst": "12/02 00:00"
-    }
-   },
-   "trend_now": 173.848,
-   "trend_broken": false,
-   "line_changes": {
-    "first": false,
-    "add_h": [],
-    "remove_h": [],
-    "add_t": null,
-    "remove_t": false,
-    "keep_broken": null,
-    "expire_broken": [
-     {
-      "kind": "down",
-      "t1": "2026-11-27T06:00:00+00:00",
-      "p1": 174.9770050048828,
-      "t2": "2026-11-30T09:00:00+00:00",
-      "p2": 174.49200439453125,
-      "slope": -0.01865386962890625,
-      "t1_jst": "11/27 15:00",
-      "t2_jst": "11/30 18:00",
-      "broken_day": "2026-12-02"
-     }
-    ]
-   },
-   "morning": {
-    "bias": "SHORT",
-    "strength": "強",
-    "note": "",
-    "price": 174.207,
-    "score": -4,
-    "d1_trend": -2,
-    "h4_trend": -2,
-    "structure": 0,
-    "invalid_level": 175.474,
-    "prev_day": {
-     "Open": 174.598,
-     "High": 175.474,
-     "Low": 174.243,
-     "Close": 174.282
-    },
-    "ema20_d1": 175.098,
-    "ema75_d1": 177.87
-   },
-   "night": {
-    "status": "弱まった",
-    "side": "WAIT",
-    "reason": "1時間足が揃っていない"
-   }
-  },
-  {
-   "symbol": "AUDUSD",
-   "digits": 5,
-   "source": "yfinance",
-   "price": 0.66436,
-   "last_bar_jst": "2026-12-03 07:00",
-   "stale": false,
-   "atr_d1": 0.00515,
-   "atr_h1": 0.0008,
-   "range_used_pct": 4.0,
-   "range_left": 49.3,
-   "ema20_h1": 0.66389,
-   "ema75_h1": 0.6636,
-   "ema200_h1": 0.66528,
-   "ema20_h4": 0.66367,
-   "ema75_h4": 0.66796,
-   "ema200_h4": 0.68004,
-   "trend_h1": 1,
-   "trend_h4": -1,
-   "trend_score": 0,
-   "levels": {
-    "prev_high": 0.66511,
-    "prev_low": 0.66089,
-    "today_high": 0.66454,
-    "today_low": 0.66432,
+    "prev_high": 0.66458,
+    "prev_low": 0.66063,
+    "today_high": 0.66291,
+    "today_low": 0.6623,
     "prev_week_high": 0.66832,
     "prev_week_low": 0.65617,
-    "pivot": 0.66346,
-    "r1": 0.66602,
-    "s1": 0.6618,
-    "r2": 0.66768,
-    "s2": 0.65924,
+    "pivot": 0.66268,
+    "r1": 0.66473,
+    "s1": 0.66078,
+    "r2": 0.66663,
+    "s2": 0.65873,
     "round_below": 0.66,
     "round_above": 0.665,
     "major0": 0.65617,
     "major1": 0.66831
    },
    "long": {
-    "zone_lo": 0.66432,
-    "zone_hi": 0.66452,
-    "sl": 0.66392,
+    "zone_lo": 0.6623,
+    "zone_hi": 0.66248,
+    "sl": 0.66193,
     "base_level": "today_low",
     "entry_mode": "now",
     "dist_pips": 0.0,
-    "tp": 0.665,
-    "tp_level": "round_above",
-    "rr": 1.17,
+    "tp": 0.66291,
+    "tp_level": "today_high",
+    "rr": 1.14,
     "dist_atr": 0.0,
-    "lots": 0.03
+    "lots": 0.04
    },
    "short": {
-    "zone_lo": 0.66434,
-    "zone_hi": 0.66454,
-    "sl": 0.66494,
-    "base_level": "today_high",
-    "entry_mode": "now",
-    "dist_pips": 0.0,
-    "tp": 0.66346,
-    "tp_level": "pivot",
-    "rr": 1.98,
-    "dist_atr": 0.0,
-    "lots": 0.03
+    "zone_lo": 0.6625,
+    "zone_hi": 0.66268,
+    "sl": 0.66305,
+    "base_level": "pivot",
+    "entry_mode": "wait",
+    "dist_pips": 1.1,
+    "tp": 0.66078,
+    "tp_level": "s1",
+    "rr": 3.95,
+    "dist_atr": 0.15,
+    "lots": 0.04
    },
-   "code_side": "WAIT",
-   "score": 0,
+   "code_side": "SHORT",
+   "score": 6,
    "lines": {
     "horizontal": [
      0.656168,
      0.668315
     ],
     "trend": {
-     "kind": "up",
-     "t1": "2026-12-02T00:00:00+00:00",
-     "p1": 0.66089,
-     "t2": "2026-12-02T14:00:00+00:00",
-     "p2": 0.66265,
-     "slope": 0.00012513143675667898,
-     "t1_jst": "12/02 09:00",
-     "t2_jst": "12/02 23:00"
+     "kind": "down",
+     "t1": "2026-12-02T15:00:00+00:00",
+     "p1": 0.66511,
+     "t2": "2026-12-03T11:00:00+00:00",
+     "p2": 0.66383,
+     "slope": -6.402134895324706e-05,
+     "t1_jst": "12/03 00:00",
+     "t2_jst": "12/03 20:00"
     }
    },
-   "trend_now": 0.66365,
-   "trend_broken": false,
-   "line_changes": {
-    "first": false,
-    "add_h": [
-     0.668315
-    ],
-    "remove_h": [],
-    "add_t": {
-     "kind": "up",
-     "t1": "2026-12-02T00:00:00+00:00",
-     "p1": 0.66089,
-     "t2": "2026-12-02T14:00:00+00:00",
-     "p2": 0.66265,
-     "slope": 0.00012513143675667898,
-     "t1_jst": "12/02 09:00",
-     "t2_jst": "12/02 23:00"
-    },
-    "remove_t": false,
-    "keep_broken": null,
-    "expire_broken": []
-   },
-   "morning": {
-    "bias": "SHORT",
-    "strength": "弱",
-    "note": "",
-    "price": 0.66436,
-    "score": -3,
-    "d1_trend": -2,
-    "h4_trend": -1,
-    "structure": 0,
-    "invalid_level": 0.66511,
-    "prev_day": {
-     "Open": 0.66265,
-     "High": 0.66511,
-     "Low": 0.66089,
-     "Close": 0.66436
-    },
-    "ema20_d1": 0.67249,
-    "ema75_d1": 0.69044
-   },
-   "night": {
-    "status": "弱まった",
-    "side": "WAIT",
-    "reason": "1時間足が揃っていない"
-   }
-  },
-  {
-   "symbol": "GBPJPY",
-   "digits": 3,
-   "source": "yfinance",
-   "price": 209.151,
-   "last_bar_jst": "2026-12-03 07:00",
-   "stale": false,
-   "atr_d1": 1.392,
-   "atr_h1": 0.241,
-   "range_used_pct": 15.0,
-   "range_left": 118.3,
-   "ema20_h1": 209.416,
-   "ema75_h1": 209.061,
-   "ema200_h1": 209.017,
-   "ema20_h4": 209.05,
-   "ema75_h4": 209.229,
-   "ema200_h4": 209.95,
-   "trend_h1": 1,
-   "trend_h4": -1,
-   "trend_score": 0,
-   "levels": {
-    "prev_high": 210.419,
-    "prev_low": 208.895,
-    "today_high": 209.327,
-    "today_low": 209.118,
-    "prev_week_high": 209.486,
-    "prev_week_low": 206.873,
-    "pivot": 209.515,
-    "r1": 210.134,
-    "s1": 208.61,
-    "r2": 211.039,
-    "s2": 207.991,
-    "round_below": 209.0,
-    "round_above": 209.5,
-    "major0": 207.083,
-    "major1": 208.189,
-    "major2": 209.114,
-    "major3": 209.516,
-    "major4": 210.201,
-    "major5": 211.179
-   },
-   "long": {
-    "zone_lo": 209.118,
-    "zone_hi": 209.178,
-    "sl": 208.997,
-    "base_level": "today_low",
-    "entry_mode": "now",
-    "dist_pips": 0.0,
-    "tp": 209.327,
-    "tp_level": "today_high",
-    "rr": 1.19,
-    "dist_atr": 0.0,
-    "lots": 0.01
-   },
-   "short": {
-    "zone_lo": 209.267,
-    "zone_hi": 209.327,
-    "sl": 209.448,
-    "base_level": "today_high",
-    "entry_mode": "wait",
-    "dist_pips": 11.6,
-    "tp": 209.118,
-    "tp_level": "today_low",
-    "rr": 1.19,
-    "dist_atr": 0.48,
-    "lots": 0.01
-   },
-   "code_side": "WAIT",
-   "score": 0,
-   "lines": {
-    "horizontal": [
-     207.082993,
-     208.188995,
-     209.113998,
-     209.516006,
-     210.201004,
-     211.179001
-    ],
-    "trend": {
-     "kind": "up",
-     "t1": "2026-11-30T22:00:00+00:00",
-     "p1": 207.874,
-     "t2": "2026-12-01T15:00:00+00:00",
-     "p2": 208.111,
-     "slope": 0.013941147748161764,
-     "t1_jst": "12/01 07:00",
-     "t2_jst": "12/02 00:00"
-    }
-   },
-   "trend_now": 208.543,
+   "trend_now": 0.66313,
    "trend_broken": false,
    "line_changes": {
     "first": false,
     "add_h": [],
     "remove_h": [],
-    "add_t": null,
+    "add_t": {
+     "kind": "down",
+     "t1": "2026-12-02T15:00:00+00:00",
+     "p1": 0.66511,
+     "t2": "2026-12-03T11:00:00+00:00",
+     "p2": 0.66383,
+     "slope": -6.402134895324706e-05,
+     "t1_jst": "12/03 00:00",
+     "t2_jst": "12/03 20:00"
+    },
     "remove_t": false,
-    "keep_broken": null,
-    "expire_broken": [
-     {
-      "kind": "down",
-      "t1": "2026-11-27T10:00:00+00:00",
-      "p1": 209.48599243164062,
-      "t2": "2026-11-30T09:00:00+00:00",
-      "p2": 209.09800720214844,
-      "slope": -0.017635692249644886,
-      "t1_jst": "11/27 19:00",
-      "t2_jst": "11/30 18:00",
-      "broken_day": "2026-12-02"
-     }
-    ]
+    "keep_broken": {
+     "kind": "up",
+     "t1": "2026-12-02T00:00:00+00:00",
+     "p1": 0.66089,
+     "t2": "2026-12-02T14:00:00+00:00",
+     "p2": 0.66265,
+     "slope": 0.00012513143675667898,
+     "t1_jst": "12/02 09:00",
+     "t2_jst": "12/02 23:00",
+     "broken_day": "2026-12-04"
+    },
+    "expire_broken": []
    },
    "morning": {
     "bias": "SHORT",
-    "strength": "弱",
+    "strength": "強",
     "note": "",
-    "price": 209.151,
-    "score": -3,
+    "price": 0.66238,
+    "score": -4,
     "d1_trend": -2,
-    "h4_trend": -1,
+    "h4_trend": -2,
     "structure": 0,
-    "invalid_level": 210.419,
+    "invalid_level": 0.66458,
     "prev_day": {
-     "Open": 209.262,
-     "High": 210.419,
-     "Low": 208.895,
-     "Close": 209.23
+     "Open": 0.66454,
+     "High": 0.66458,
+     "Low": 0.66063,
+     "Close": 0.66282
     },
-    "ema20_d1": 209.479,
-    "ema75_d1": 210.796
+    "ema20_d1": 0.67157,
+    "ema75_d1": 0.68972
    },
    "night": {
-    "status": "弱まった",
-    "side": "WAIT",
-    "reason": "1時間足が揃っていない"
+    "status": "維持",
+    "side": "SHORT",
+    "reason": ""
    }
   }
  ],
  "errors": [],
- "text": "【朝 07:46　今日の方向】\n・EURUSD：ショート（強）　点数-5／撤退ライン 1.08755\n・USDJPY：ロング（強）　点数+4／撤退ライン 160.415\n・GBPUSD：ショート（強）　点数-4／撤退ライン 1.30356\n・EURJPY：ショート（強）　点数-4／撤退ライン 175.474\n・AUDUSD：ショート（弱）　点数-3／撤退ライン 0.66511\n・GBPJPY：ショート（弱）　点数-3／撤退ライン 210.419\n［スマホのMT5で引いておく線］（色：日足の水平線＝白・実線／1時間足のトレンド線＝緑・実線／割れたトレンド線＝灰色）\n・EURUSD\n  消す（白の水平線）：1.11657\n・GBPUSD\n  消す：灰色の割れたトレンド線 11/27 21:00→11/30 18:00（役目終了）\n・EURJPY\n  消す：灰色の割れたトレンド線 11/27 15:00→11/30 18:00（役目終了）\n・AUDUSD\n  引く（水平線・白・実線）：0.66831\n  引く：トレンド線（1時間足・緑・実線）12/02 09:00 0.66089 → 12/02 23:00 0.66265（上昇・今は0.66365付近）\n・GBPJPY\n  消す：灰色の割れたトレンド線 11/27 19:00→11/30 18:00（役目終了）\n  その他（USDJPY）は変更なし\n［時間割］\n  23:30 NY株式市場オープン（値動きが出やすい）\n  01:00 ロンドンフィックス（急な値動きに注意）\n［前日(12-02)の答え合わせ］\n  朝の方向：的中1・外れ1・判定外2\n  夜の推奨13件：利確0・損切り5・未到達8・決着なし0\n［これまでの朝の方向（8日分・判定外は除く）］\n  強：的中12・外れ9（的中率57%・21件）／弱：的中6・外れ1（的中率86%・7件）　※各30件そろうまでは参考\n［紙上トレード：朝の方向に朝エントリー・撤退ラインで損切り・NYクローズで決済・コスト込み］\n  前日：USDJPY +0.01R（NYクローズ）／EURUSD +0.30R（NYクローズ）／GBPUSD +0.04R（NYクローズ）／AUDUSD -0.53R（NYクローズ）　合計 -0.18R（約-54円）\n  累計（8日・45件）：+2.56R（約+768円）・勝率47%・損切り16件・1件平均+0.06R　内訳 強 +6.46R（26件）／弱 -3.90R（19件）\n※水準は無料データ基準。発注前に自分のチャートで確認",
+ "text": "【朝 07:46　今日の方向】\n・EURUSD：ショート（強）　点数-5／撤退ライン 1.08472\n・GBPUSD：ショート（強）　点数-5／撤退ライン 1.30183\n・EURJPY：ショート（強）　点数-5／撤退ライン 174.378\n・GBPJPY：ショート（強）　点数-5／撤退ライン 209.327\n・USDJPY：ロング（強）　点数+4／撤退ライン 160.180\n・AUDUSD：ショート（強）　点数-4／撤退ライン 0.66458\n［スマホのMT5で引いておく線］（色：日足の水平線＝白・実線／1時間足のトレンド線＝緑・実線／割れたトレンド線＝灰色）\n・EURJPY\n  灰色に変えて残す：割れたトレンド線 12/01 07:00→12/02 00:00（戻ってきたら今度は上値を抑える壁になりやすい。明日まで）\n  引く：トレンド線（1時間足・緑・実線）12/03 07:00 174.378 → 12/04 01:00 174.122（下降・今は174.037付近）\n・GBPJPY\n  灰色に変えて残す：割れたトレンド線 12/01 07:00→12/02 00:00（戻ってきたら今度は上値を抑える壁になりやすい。明日まで）\n  新しいトレンド線：今は条件に合う線なし\n・AUDUSD\n  灰色に変えて残す：割れたトレンド線 12/02 09:00→12/02 23:00（戻ってきたら今度は上値を抑える壁になりやすい。明日まで）\n  引く：トレンド線（1時間足・緑・実線）12/03 00:00 0.66511 → 12/03 20:00 0.66383（下降・今は0.66313付近）\n  その他（EURUSD・GBPUSD・USDJPY）は変更なし\n［時間割］\n  22:30 USD Average Hourly Earnings m/m→ 22:15〜22:45は入らない\n  22:30 USD 雇用統計(非農業部門)→ 22:15〜22:45は入らない\n  22:30 USD 失業率→ 22:15〜22:45は入らない\n  23:30 NY株式市場オープン（値動きが出やすい）\n  01:00 ロンドンフィックス（急な値動きに注意）\n［前日(12-03)の答え合わせ］\n  朝の方向：的中4・外れ0・判定外2\n  夜の推奨9件：利確2・損切り4・未到達3・決着なし0\n［これまでの朝の方向（9日分・判定外は除く）］\n  強：的中14・外れ9（的中率61%・23件）／弱：的中8・外れ1（的中率89%・9件）　※各30件そろうまでは参考\n［紙上トレード：朝の方向に朝エントリー・撤退ラインで損切り・NYクローズで決済・コスト込み］\n  前日：USDJPY -1.04R（損切り）／EURUSD +0.54R（NYクローズ）／GBPUSD +2.19R（NYクローズ）／AUDUSD +1.85R（NYクローズ）／EURJPY +0.14R（NYクローズ）／GBPJPY +0.39R（NYクローズ）　合計 +4.07R（約+1,221円）\n  累計（9日・51件）：+6.63R（約+1,989円）・勝率51%・損切り17件・1件平均+0.13R　内訳 強 +8.29R（30件）／弱 -1.66R（21件）\n※水準は無料データ基準。発注前に自分のチャートで確認",
  "push_result": "ok 200 (try 1)"
 }
