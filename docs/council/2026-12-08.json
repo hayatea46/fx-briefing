@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-08",
+ "generated_jst": "2026-12-08 07:50",
+ "pairs": {
+  "AUDUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向き。ただし昼の豪州政策金利発表の結果を見てから"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "下向きだが利益幅が小さく、円買い介入への警戒で急な動きの恐れ"
+  },
+  "GBPUSD": {
+   "direction": "WAIT",
+   "reason": "1時間足と4時間足の向きが揃っていない"
+  },
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "方向なし。介入警戒の話題もあり見送り"
+  },
+  "EURUSD": {
+   "direction": "WAIT",
+   "reason": "方向なし"
+  },
+  "EURJPY": {
+   "direction": "WAIT",
+   "reason": "方向なし"
+  }
+ }
+}
