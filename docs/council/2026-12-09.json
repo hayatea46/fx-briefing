@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-09",
+ "generated_jst": "2026-12-09 07:55",
+ "pairs": {
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "足の向きは上で揃うが利益幅が小さく、160円台の介入警戒と今週のFOMC前で見送り"
+  },
+  "AUDUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向きで夜の判定も維持。豪ドル買い戻しのニュースには注意"
+  },
+  "EURUSD": {
+   "direction": "WAIT",
+   "reason": "1時間足が揃っておらず、夕方にラガルド総裁発言あり"
+  },
+  "GBPUSD": {
+   "direction": "WAIT",
+   "reason": "1時間足と4時間足の向きが揃っていない"
+  },
+  "EURJPY": {
+   "direction": "WAIT",
+   "reason": "方向なし"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "方向なし"
+  }
+ }
+}
