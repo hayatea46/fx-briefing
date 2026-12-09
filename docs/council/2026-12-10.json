@@ -1,0 +1,12 @@
+{
+ "trade_day": "2026-12-10",
+ "generated_jst": "2026-12-10 08:00",
+ "pairs": {
+  "USDJPY": {"direction": "WAIT", "reason": "日足・4時間足は上向きだが、160円台で日米当局の介入けん制が続き、今夜の米CPIと今週のFOMCを控えて急変リスクが大きいため見送り"},
+  "EURUSD": {"direction": "WAIT", "reason": "日足は下向き・1時間足は上向きで揃わず、今夜の米CPIで方向が変わりやすい"},
+  "GBPUSD": {"direction": "WAIT", "reason": "日足は下向き・1時間足は上向きで揃っていない"},
+  "AUDUSD": {"direction": "WAIT", "reason": "日足は下向きだが前日は上昇し下降トレンド線を上抜け、売りの根拠が弱い"},
+  "EURJPY": {"direction": "WAIT", "reason": "日足と4時間足の向きが逆で、円介入リスクもある"},
+  "GBPJPY": {"direction": "WAIT", "reason": "日足と4時間足の向きが逆で、円介入リスクもある"}
+ }
+}
