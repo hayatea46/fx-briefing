@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-11",
+ "generated_jst": "2026-12-11 08:00",
+ "pairs": {
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "数字はロングだが、円安が進んだ水準で日本と米国の当局が今月はじめから口先で円安をけん制しており、急な円高（介入）リスクを反対意見役が重視"
+  },
+  "EURUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向きで朝の方向と一致。今日は米欧の大きな指標がなく見送る理由が弱い"
+  },
+  "GBPUSD": {
+   "direction": "WAIT",
+   "reason": "下向きだが16:00のイギリスGDPで向きが変わる可能性があり、結果を見るまで見送り"
+  },
+  "AUDUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向きで朝の方向と一致。今日の大きな材料なし"
+  },
+  "EURJPY": {
+   "direction": "WAIT",
+   "reason": "朝の方向なし。円の介入警戒も重なる"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "朝の方向なし。イギリスGDPと円の介入警戒が重なる"
+  }
+ }
+}
