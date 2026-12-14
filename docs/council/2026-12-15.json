@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-15",
+ "generated_jst": "2026-12-15 07:55",
+ "pairs": {
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "日足・4時間足は上向きだが1時間足の勢いが弱く、今週は日銀会合を控えて円が急に動くおそれがあるため見送り"
+  },
+  "EURUSD": {
+   "direction": "SHORT",
+   "reason": "全時間足で下向きがそろっている。夜のPPI前後だけ避ける"
+  },
+  "GBPUSD": {
+   "direction": "WAIT",
+   "reason": "下向きはそろうが、16時の英国雇用統計と今週の英中銀会合で振れやすいため見送り"
+  },
+  "AUDUSD": {
+   "direction": "SHORT",
+   "reason": "全時間足で下向き。目立った豪ドルの予定がなく、夜の判定もショート維持"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "英国の指標と日銀会合週が重なり、両方の通貨で急変リスクがあるため見送り"
+  },
+  "EURJPY": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向き。ただし日銀会合週なので小さめの意識で"
+  }
+ }
+}
