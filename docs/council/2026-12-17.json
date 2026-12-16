@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-17",
+ "generated_jst": "2026-12-17 08:05",
+ "pairs": {
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "トレンドは上向きだが、政府の円安けん制が続き介入で急落する恐れ"
+  },
+  "EURUSD": {
+   "direction": "WAIT",
+   "reason": "下向きトレンドだが、夜にECBの利上げ予想の発表と会見があり反発の恐れ"
+  },
+  "GBPUSD": {
+   "direction": "WAIT",
+   "reason": "下向きトレンドだが、夜の英国の金利発表は利上げか据え置きか割れていて読めない"
+  },
+  "AUDUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向き、朝の豪雇用統計を通過すれば夜の大きな予定が少ない"
+  },
+  "EURJPY": {
+   "direction": "WAIT",
+   "reason": "下向きトレンドだが、ECB発表と円介入の両方の不確実さがある"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "下向きトレンドだが、英国の金利発表と円介入の両方の不確実さがある"
+  }
+ }
+}
