@@ -1,0 +1,12 @@
+{
+ "trade_day": "2026-12-18",
+ "generated_jst": "2026-12-18 07:50",
+ "pairs": {
+  "GBPUSD": {"direction": "SHORT", "reason": "日足・4時間足とも下向きで、円絡みの重要発表の影響が小さい。英小売売上は中程度の指標"},
+  "EURJPY": {"direction": "WAIT", "reason": "昼に日銀の利上げ判断と総裁会見があり、円の向きが決まるまで待つ方が安全"},
+  "GBPJPY": {"direction": "WAIT", "reason": "日銀発表に加え、1日の値幅をすでに多く使っており夜の計画も利益幅不足"},
+  "EURUSD": {"direction": "WAIT", "reason": "下向きだが強さは弱で、価格が撤退ライン付近まで戻っている"},
+  "USDJPY": {"direction": "WAIT", "reason": "日足は上・1時間足は下で食い違い、日銀発表も控える"},
+  "AUDUSD": {"direction": "WAIT", "reason": "朝の方向なし。前日に大きく戻しており向きがはっきりしない"}
+ }
+}
