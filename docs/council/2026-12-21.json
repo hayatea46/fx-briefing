@@ -1,0 +1,12 @@
+{
+ "trade_day": "2026-12-21",
+ "generated_jst": "2026-12-21 08:05",
+ "pairs": {
+  "USDJPY": {"direction": "WAIT", "reason": "日足・4時間足は上だが1時間足は下で食い違い、今の水準は財務大臣が介入をにおわせた水準で急な円高の危険がある"},
+  "EURUSD": {"direction": "SHORT", "reason": "日足・4時間足・1時間足とも下向きで、新しい下降トレンド線の下にある。重要指標なし"},
+  "GBPUSD": {"direction": "SHORT", "reason": "全時間足が下向きで夜の判定も維持。重要指標なし"},
+  "EURJPY": {"direction": "WAIT", "reason": "形は下向きだが前週安値付近まで来ており、介入で円が急に動くと値が飛ぶ。円絡みは様子見"},
+  "GBPJPY": {"direction": "WAIT", "reason": "1時間足が揃っておらず夜の計画も利益幅不足。円絡みの介入リスクもある"},
+  "AUDUSD": {"direction": "WAIT", "reason": "朝の方向なし。1時間足と4時間足が逆向き"}
+ }
+}
