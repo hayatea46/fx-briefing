@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-22",
+ "generated_jst": "2026-12-22 07:55",
+ "pairs": {
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "上向きだが（弱）で、円安けん制（介入警戒）の発言が続いており急落リスクがある"
+  },
+  "EURUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向きでそろっている。反対材料は年末の薄い商い程度"
+  },
+  "GBPUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向きでそろっている"
+  },
+  "EURJPY": {
+   "direction": "SHORT",
+   "reason": "下向きがそろっており、円高方向の介入があっても方向と同じ"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "下向きだが価格が撤退ラインのすぐ近くで、損切りまでの余裕が小さい"
+  },
+  "AUDUSD": {
+   "direction": "WAIT",
+   "reason": "朝の方向なし。足の向きがそろっていない"
+  }
+ }
+}
