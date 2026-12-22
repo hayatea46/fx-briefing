@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-23",
+ "generated_jst": "2026-12-23 07:55",
+ "pairs": {
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "上向きだが（弱）で、夜は1時間足が揃っていない。円安けん制（介入警戒）が続き、夜にコアPCEもある"
+  },
+  "EURUSD": {
+   "direction": "WAIT",
+   "reason": "日足・4時間足は下向きだが（弱）。昨夜の推奨は損切りが続き、夜にコアPCEで振れやすい"
+  },
+  "GBPUSD": {
+   "direction": "WAIT",
+   "reason": "下向きだが（弱）で、1時間足は上向きのトレンド線が出ており揃っていない"
+  },
+  "EURJPY": {
+   "direction": "SHORT",
+   "reason": "下向きがそろっている。円高方向の介入があっても方向と同じ"
+  },
+  "GBPJPY": {
+   "direction": "SHORT",
+   "reason": "下向きがそろっている。ただし昨日は撤退ラインで損切りになっており、戻りに注意"
+  },
+  "AUDUSD": {
+   "direction": "WAIT",
+   "reason": "朝の方向なし。足の向きがそろっていない"
+  }
+ }
+}
