@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-24",
+ "generated_jst": "2026-12-24 08:05",
+ "pairs": {
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "上昇の流れはあるが、植田総裁の発言と円買い介入への警戒があり、反対意見役が見送りを主張"
+  },
+  "EURUSD": {
+   "direction": "SHORT",
+   "reason": "下落の流れが続き、今日は大きな米指標なし"
+  },
+  "GBPUSD": {
+   "direction": "SHORT",
+   "reason": "下落の流れが続き、今日は大きな米指標なし"
+  },
+  "EURJPY": {
+   "direction": "WAIT",
+   "reason": "円の材料（植田総裁発言・介入警戒）で振れやすい"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "円の材料で振れやすく、値幅も大きい"
+  },
+  "AUDUSD": {
+   "direction": "WAIT",
+   "reason": "方向の点数が弱く、クリスマスで取引が薄い"
+  }
+ }
+}
