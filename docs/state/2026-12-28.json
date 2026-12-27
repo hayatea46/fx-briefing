@@ -1,0 +1,122 @@
+{
+ "trade_day": "2026-12-28",
+ "created_jst": "2026-12-28 07:46",
+ "created_utc": "2026-12-27T22:46:48.427412+00:00",
+ "pairs": {
+  "USDJPY": {
+   "bias": "LONG",
+   "strength": "弱",
+   "note": "",
+   "price": 161.8,
+   "score": 3,
+   "d1_trend": 2,
+   "h4_trend": 1,
+   "structure": 0,
+   "invalid_level": 161.717,
+   "prev_day": {
+    "Open": 161.934,
+    "High": 161.985,
+    "Low": 161.717,
+    "Close": 161.8
+   },
+   "ema20_d1": 161.197,
+   "ema75_d1": 159.699
+  },
+  "EURUSD": {
+   "bias": "SHORT",
+   "strength": "弱",
+   "note": "",
+   "price": 1.07043,
+   "score": -3,
+   "d1_trend": -2,
+   "h4_trend": -1,
+   "structure": 0,
+   "invalid_level": 1.07158,
+   "prev_day": {
+    "Open": 1.07043,
+    "High": 1.07158,
+    "Low": 1.06975,
+    "Close": 1.07158
+   },
+   "ema20_d1": 1.07815,
+   "ema75_d1": 1.10464
+  },
+  "GBPUSD": {
+   "bias": "SHORT",
+   "strength": "弱",
+   "note": "",
+   "price": 1.27964,
+   "score": -3,
+   "d1_trend": -2,
+   "h4_trend": -1,
+   "structure": 0,
+   "invalid_level": 1.27998,
+   "prev_day": {
+    "Open": 1.2792,
+    "High": 1.27998,
+    "Low": 1.2772,
+    "Close": 1.27917
+   },
+   "ema20_d1": 1.28886,
+   "ema75_d1": 1.3131
+  },
+  "AUDUSD": {
+   "bias": "SHORT",
+   "strength": "弱",
+   "note": "",
+   "price": 0.65257,
+   "score": -3,
+   "d1_trend": -2,
+   "h4_trend": -1,
+   "structure": 0,
+   "invalid_level": 0.65257,
+   "prev_day": {
+    "Open": 0.65181,
+    "High": 0.65257,
+    "Low": 0.65168,
+    "Close": 0.65257
+   },
+   "ema20_d1": 0.65439,
+   "ema75_d1": 0.67612
+  },
+  "EURJPY": {
+   "bias": "SHORT",
+   "strength": "強",
+   "note": "",
+   "price": 172.8,
+   "score": -4,
+   "d1_trend": -2,
+   "h4_trend": -2,
+   "structure": 0,
+   "invalid_level": 173.45,
+   "prev_day": {
+    "Open": 172.903,
+    "High": 173.45,
+    "Low": 172.738,
+    "Close": 172.8
+   },
+   "ema20_d1": 173.668,
+   "ema75_d1": 176.294
+  },
+  "GBPJPY": {
+   "bias": "WAIT",
+   "strength": "",
+   "note": "点数はSHORTだが朝の時点で前日の高値を抜けている",
+   "price": 207.216,
+   "score": -3,
+   "d1_trend": -2,
+   "h4_trend": -1,
+   "structure": 0,
+   "invalid_level": null,
+   "prev_day": {
+    "Open": 207.126,
+    "High": 207.161,
+    "Low": 205.964,
+    "Close": 207.161
+   },
+   "ema20_d1": 207.721,
+   "ema75_d1": 209.635
+  }
+ },
+ "night_recs": []
+}
