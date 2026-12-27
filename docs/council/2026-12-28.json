@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-28",
+ "generated_jst": "2026-12-28 08:05",
+ "pairs": {
+  "EURJPY": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足・1時間足とも下向きで揃っている。年末の薄い相場なので無理はしない"
+  },
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "上向きだが勢いは弱く、12月は円買い介入への警戒が続いており年末の薄商いで急変しやすい"
+  },
+  "EURUSD": {
+   "direction": "WAIT",
+   "reason": "1時間足が上、4時間足が下で食い違い、夜の判定も弱まった"
+  },
+  "GBPUSD": {
+   "direction": "WAIT",
+   "reason": "1時間足が上、4時間足が下で食い違い、夜の判定も弱まった"
+  },
+  "AUDUSD": {
+   "direction": "WAIT",
+   "reason": "今の値が撤退ラインと同じ位置で、入ってもすぐ切られやすい"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "朝の時点で前日の高値を抜けており方向が定まらない"
+  }
+ }
+}
