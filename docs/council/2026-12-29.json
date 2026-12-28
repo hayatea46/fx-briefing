@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-29",
+ "generated_jst": "2026-12-29 07:58",
+ "pairs": {
+  "USDJPY": {
+   "direction": "WAIT",
+   "reason": "数字は上向きだが、すぐ上に日足の水平線があり、介入警戒と年末の薄い相場で急落リスクがあるため見送り"
+  },
+  "EURUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向きで下降トレンド線の下。ただし先週安値付近の水平線が近く、下げ止まりに注意"
+  },
+  "GBPUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向き、夜の判定もショート維持。年末の急変動には注意"
+  },
+  "AUDUSD": {
+   "direction": "WAIT",
+   "reason": "1時間足・4時間足の下向きが弱く、使えるトレンド線もないため見送り"
+  },
+  "EURJPY": {
+   "direction": "WAIT",
+   "reason": "上の足と下の足で向きがそろっていない"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "上の足と下の足で向きがそろっていない"
+  }
+ }
+}
