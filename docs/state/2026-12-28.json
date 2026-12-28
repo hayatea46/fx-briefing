@@ -118,5 +118,26 @@
    "ema75_d1": 209.635
   }
  },
- "night_recs": []
+ "night_recs": [
+  {
+   "symbol": "EURUSD",
+   "side": "SHORT",
+   "zone_lo": 1.06888,
+   "zone_hi": 1.06914,
+   "sl": 1.06966,
+   "tp": 1.06758,
+   "time_utc": "2026-12-28T11:03:00.974393+00:00",
+   "time_jst": "20:03"
+  },
+  {
+   "symbol": "GBPUSD",
+   "side": "SHORT",
+   "zone_lo": 1.27726,
+   "zone_hi": 1.27759,
+   "sl": 1.27823,
+   "tp": 1.27601,
+   "time_utc": "2026-12-28T11:03:00.974393+00:00",
+   "time_jst": "20:03"
+  }
+ ]
 }
