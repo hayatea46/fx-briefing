@@ -1,0 +1,30 @@
+{
+ "trade_day": "2026-12-30",
+ "generated_jst": "2026-12-30 07:58",
+ "pairs": {
+  "USDJPY": {
+   "direction": "LONG",
+   "reason": "日足・4時間足とも上向きで揃う。ただし年末の薄商いと円買い介入への警戒は残る"
+  },
+  "EURUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向き。今日は大きな指標なし"
+  },
+  "GBPUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向き。今日は大きな指標なし"
+  },
+  "EURJPY": {
+   "direction": "WAIT",
+   "reason": "1時間足が揃っておらず夜の判定も弱まった。反対意見役の見送りを採用"
+  },
+  "AUDUSD": {
+   "direction": "SHORT",
+   "reason": "日足・4時間足とも下向きで夜の判定も維持"
+  },
+  "GBPJPY": {
+   "direction": "WAIT",
+   "reason": "日足と4時間足の向きが食い違う"
+  }
+ }
+}
