@@ -118,5 +118,26 @@
    "ema75_d1": 209.579
   }
  },
- "night_recs": []
+ "night_recs": [
+  {
+   "symbol": "USDJPY",
+   "side": "LONG",
+   "zone_lo": 162.708,
+   "zone_hi": 162.742,
+   "sl": 162.639,
+   "tp": 162.857,
+   "time_utc": "2026-12-29T11:03:01.165975+00:00",
+   "time_jst": "20:03"
+  },
+  {
+   "symbol": "EURUSD",
+   "side": "SHORT",
+   "zone_lo": 1.06805,
+   "zone_hi": 1.06826,
+   "sl": 1.0687,
+   "tp": 1.06689,
+   "time_utc": "2026-12-29T11:03:01.165975+00:00",
+   "time_jst": "20:03"
+  }
+ ]
 }
