@@ -1,0 +1,122 @@
+{
+ "trade_day": "2026-12-30",
+ "created_jst": "2026-12-30 07:47",
+ "created_utc": "2026-12-29T22:47:01.337926+00:00",
+ "pairs": {
+  "USDJPY": {
+   "bias": "LONG",
+   "strength": "強",
+   "note": "",
+   "price": 162.704,
+   "score": 4,
+   "d1_trend": 2,
+   "h4_trend": 2,
+   "structure": 0,
+   "invalid_level": 162.545,
+   "prev_day": {
+    "Open": 162.682,
+    "High": 162.857,
+    "Low": 162.545,
+    "Close": 162.748
+   },
+   "ema20_d1": 161.473,
+   "ema75_d1": 159.855
+  },
+  "EURUSD": {
+   "bias": "SHORT",
+   "strength": "強",
+   "note": "",
+   "price": 1.06281,
+   "score": -5,
+   "d1_trend": -2,
+   "h4_trend": -2,
+   "structure": -1,
+   "invalid_level": 1.06929,
+   "prev_day": {
+    "Open": 1.06701,
+    "High": 1.06929,
+    "Low": 1.06247,
+    "Close": 1.0627
+   },
+   "ema20_d1": 1.07573,
+   "ema75_d1": 1.10258
+  },
+  "GBPUSD": {
+   "bias": "SHORT",
+   "strength": "強",
+   "note": "",
+   "price": 1.27358,
+   "score": -5,
+   "d1_trend": -2,
+   "h4_trend": -2,
+   "structure": -1,
+   "invalid_level": 1.28059,
+   "prev_day": {
+    "Open": 1.27724,
+    "High": 1.28059,
+    "Low": 1.27246,
+    "Close": 1.27307
+   },
+   "ema20_d1": 1.28636,
+   "ema75_d1": 1.31113
+  },
+  "AUDUSD": {
+   "bias": "SHORT",
+   "strength": "強",
+   "note": "",
+   "price": 0.64986,
+   "score": -4,
+   "d1_trend": -2,
+   "h4_trend": -2,
+   "structure": 0,
+   "invalid_level": 0.65317,
+   "prev_day": {
+    "Open": 0.65125,
+    "High": 0.65317,
+    "Low": 0.64965,
+    "Close": 0.64965
+   },
+   "ema20_d1": 0.65367,
+   "ema75_d1": 0.67479
+  },
+  "EURJPY": {
+   "bias": "SHORT",
+   "strength": "強",
+   "note": "",
+   "price": 172.894,
+   "score": -5,
+   "d1_trend": -2,
+   "h4_trend": -2,
+   "structure": -1,
+   "invalid_level": 174.001,
+   "prev_day": {
+    "Open": 173.536,
+    "High": 174.001,
+    "Low": 172.86,
+    "Close": 172.975
+   },
+   "ema20_d1": 173.596,
+   "ema75_d1": 176.138
+  },
+  "GBPJPY": {
+   "bias": "WAIT",
+   "strength": "",
+   "note": "",
+   "price": 207.091,
+   "score": -1,
+   "d1_trend": -2,
+   "h4_trend": 1,
+   "structure": 0,
+   "invalid_level": null,
+   "prev_day": {
+    "Open": 207.745,
+    "High": 208.395,
+    "Low": 207.031,
+    "Close": 207.149
+   },
+   "ema20_d1": 207.67,
+   "ema75_d1": 209.521
+  }
+ },
+ "night_recs": []
+}
