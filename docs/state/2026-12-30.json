@@ -118,5 +118,46 @@
    "ema75_d1": 209.521
   }
  },
- "night_recs": []
+ "night_recs": [
+  {
+   "symbol": "EURUSD",
+   "side": "SHORT",
+   "zone_lo": 1.06225,
+   "zone_hi": 1.06247,
+   "sl": 1.06292,
+   "tp": 1.0609,
+   "time_utc": "2026-12-30T11:03:01.144783+00:00",
+   "time_jst": "20:03"
+  },
+  {
+   "symbol": "GBPUSD",
+   "side": "SHORT",
+   "zone_lo": 1.27191,
+   "zone_hi": 1.2722,
+   "sl": 1.27277,
+   "tp": 1.27034,
+   "time_utc": "2026-12-30T11:03:01.144783+00:00",
+   "time_jst": "20:03"
+  },
+  {
+   "symbol": "AUDUSD",
+   "side": "SHORT",
+   "zone_lo": 0.64948,
+   "zone_hi": 0.64965,
+   "sl": 0.64998,
+   "tp": 0.64847,
+   "time_utc": "2026-12-30T11:03:01.144783+00:00",
+   "time_jst": "20:03"
+  },
+  {
+   "symbol": "EURJPY",
+   "side": "SHORT",
+   "zone_lo": 172.446,
+   "zone_hi": 172.5,
+   "sl": 172.609,
+   "tp": 172.243,
+   "time_utc": "2026-12-30T11:03:01.144783+00:00",
+   "time_jst": "20:03"
+  }
+ ]
 }
