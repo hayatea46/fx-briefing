@@ -1,0 +1,12 @@
+{
+ "trade_day": "2026-12-31",
+ "generated_jst": "2026-12-31 08:05",
+ "pairs": {
+  "EURUSD": {"direction": "WAIT", "reason": "下降は続くが値段がキリのいい節目の真上で下値余地が小さく、大みそかの薄商いで見送り"},
+  "GBPUSD": {"direction": "WAIT", "reason": "下降は続くが当日安値付近で利幅が取りにくく、薄商いで見送り"},
+  "AUDUSD": {"direction": "WAIT", "reason": "下降は続くが前週安値が近く反発しやすい位置、薄商いで見送り"},
+  "EURJPY": {"direction": "SHORT", "reason": "日足・4時間足とも下向き、円の介入警戒も円高側で方向と矛盾しない"},
+  "GBPJPY": {"direction": "SHORT", "reason": "日足・4時間足とも下向きで新しい下降トレンド線あり、夜の判定もショート維持"},
+  "USDJPY": {"direction": "WAIT", "reason": "朝の方向なし、介入警戒で急変リスクが高い"}
+ }
+}
