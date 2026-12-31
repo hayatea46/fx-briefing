@@ -1,0 +1,12 @@
+{
+ "trade_day": "2027-01-01",
+ "generated_jst": "2027-01-01 08:00",
+ "pairs": {
+  "USDJPY": {"direction": "WAIT", "reason": "上向きは続くが元日で主要市場が休み、薄商いで急変しやすく見送り"},
+  "EURUSD": {"direction": "WAIT", "reason": "下降は続くが前日安値付近で下値余地が読みにくく、元日の薄商いで見送り"},
+  "GBPUSD": {"direction": "WAIT", "reason": "下降は続くが元日の薄商いで値が飛びやすく見送り"},
+  "EURJPY": {"direction": "WAIT", "reason": "下降は続くが夜の判定も利幅不足、元日の薄商いで見送り"},
+  "AUDUSD": {"direction": "WAIT", "reason": "下降は続くが前週安値が近く反発しやすい位置、元日で見送り"},
+  "GBPJPY": {"direction": "WAIT", "reason": "下降は続くが夜の判定も利幅不足、元日の薄商いで見送り"}
+ }
+}
